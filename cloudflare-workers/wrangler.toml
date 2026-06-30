@@ -1,0 +1,10 @@
+name = "dex-push-worker"
+main = "send-push-notification.js"
+compatibility_date = "2025-01-01"
+
+# Secrets (set via: wrangler secret put <NAME>)
+# WEBHOOK_SECRET          — كلمة سر للتحقق من Supabase
+# SUPABASE_URL            — https://xxx.supabase.co
+# SUPABASE_SERVICE_ROLE_KEY — مفتاح الخدمة (سري — لا تضعه في الكود)
+# G_SERVICE_ACCOUNT       — JSON كامل لـ Firebase Service Account
+# G_PROJECT_ID            — Firebase Project ID

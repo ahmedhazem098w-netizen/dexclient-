@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="192"
+    android:viewportHeight="192">
+
+    <!-- خلفية دائرية #001E28 -->
+    <path
+        android:fillColor="#001E28"
+        android:pathData="M96,0C43.02,0 0,43.02 0,96C0,148.98 43.02,192 96,192C148.98,192 192,148.98 192,96C192,43.02 148.98,0 96,0Z"/>
+
+    <!-- حرف D ذهبي — الشكل الخارجي -->
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M40,35L40,157L96,157C130,157 157,130 157,96C157,62 130,35 96,35Z"/>
+
+    <!-- قطع داخلي بنفس لون الخلفية لإظهار حرف D بشكل صحيح -->
+    <path
+        android:fillColor="#001E28"
+        android:pathData="M68,63L68,129L96,129C113,129 127,116 127,96C127,76 113,63 96,63Z"/>
+
+</vector>
